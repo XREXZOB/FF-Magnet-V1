@@ -1,0 +1,10 @@
+[Aimbot_Config]
+Aim_Lock=1
+Aim_Assist_Magnet=99999
+Auto_Headshot=true
+Zero_Recoil=true
+
+[Sensitivity_Settings]
+General=100
+Red_Dot=100
+Hitbox_Scale=1.5
